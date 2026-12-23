@@ -1,0 +1,9 @@
+bnuyware.exe
+build/
+configs/
+sounds/
+games/
+pfp*
+profile.txt
+*.tmp
+cs2-mcp/
